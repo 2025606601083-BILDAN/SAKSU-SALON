@@ -33,12 +33,12 @@ main>.container{padding-top:48px;padding-bottom:72px}
 .btn-penuh{width:100%}
 
 /* Beranda */
-.hero{background:var(--pekat);color:#fff;padding:64px 0}
-.judul-hero{font-size:clamp(2.3rem,4.5vw,3.5rem);font-weight:700}
-.sub-hero{color:var(--abu-gelap);max-width:30em;margin-bottom:28px}
-.foto-hero{width:100%;height:480px;object-fit:cover}
-.info-buka{color:var(--abu-gelap);font-size:.9rem;margin-top:32px}
-.info-buka #chipJamHariIni{display:block}
+.hero{background:linear-gradient(rgba(34,18,18,.72),rgba(34,18,18,.72)),url(../img/hero.jpg) center/cover no-repeat;color:#fff;min-height:88vh;display:flex;align-items:center;text-align:center;padding:80px 0}
+.judul-hero{font-size:clamp(2.6rem,9vw,4.2rem);font-weight:700;line-height:1.05}
+.sub-hero{color:#e8e0d8;max-width:34em;margin:0 auto 32px}
+.btn-hero{width:100%;max-width:420px;padding:16px;font-size:1.1rem}
+.info-buka{text-align:center;color:var(--abu);font-size:.95rem;margin:0;padding:20px 16px;background:var(--krem)}
+.info-buka #chipJamHariIni{display:block;margin-top:8px}
 .chip-jam{display:inline-block;margin-right:10px}
 .bagian{padding:56px 0}
 .bagian h2{margin-top:0}
@@ -139,7 +139,6 @@ footer strong{color:#fff}
 .nav-menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--pekat);flex-direction:column;gap:14px;padding:16px 24px}
 .nav-menu.buka{display:flex}
 #btnHamburger{display:block}
-.foto-hero{height:300px;margin-top:24px}
 .bagian{padding:48px 0}
 }
 @media print{.header-situs,footer,.aksi-konfirmasi,.riwayat-wrap{display:none}}
