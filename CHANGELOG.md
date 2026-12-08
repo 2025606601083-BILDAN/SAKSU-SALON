@@ -2,6 +2,10 @@
 
 Semua perubahan penting di repo ini dicatat di sini.
 
+## [9.1.0] — 9 Desember 2026
+
+- Hero beranda diubah mengikuti komposisi referensi Next Salon: foto jadi latar full-bleed dengan overlay gelap, teks di tengah (judul, subjudul, tombol oranye). Sebelumnya hero berupa blok gelap polos dengan teks rata kiri dan foto terpisah di samping/bawah — komposisinya masih terasa seperti template AI. Baris jam buka hari ini dipindah ke bawah hero sebagai satu baris teks di tengah. Hook #papanTanggal, #chipJamHariIni, dan #populerList tetap.
+
 ## [9.0.0] — 9 Desember 2026
 
 - Desain ulang mengikuti referensi https://nextsalon.co.id/ (Next Premium Barbershop), dibuat di Claude dari design.md: palet oranye primer `#F73F03` + coklat gelap `#271F1F`/`#221212` + krem hangat `#F7F4F0` + putih + abu `#A1A1A1`; font Jost (menggantikan Sora + Inter); header/hero/footer latar gelap, bagian statistik angka besar, CTA oranye. Dibanding v8, judul lebih kecil, jarak antar bagian lebih rapat, filter tidak lagi berbentuk pil, ajakan booking rata kiri.
