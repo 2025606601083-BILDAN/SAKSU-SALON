@@ -171,9 +171,40 @@ figcaption{color:var(--abu);font-size:.88rem;margin-top:8px}
 .baris-slot .status-slot{color:var(--abu-gelap)}
 .btn-ambil{background:none;border:0;border-bottom:1px solid var(--oranye);color:var(--oranye);font-weight:500;padding:0;text-decoration:none;cursor:pointer}
 .papan-kosong{color:var(--abu-gelap);margin:0}
-.sec-head{border-bottom:1px solid var(--garis)}
-.sec-head h2{margin:0}
-.sec-head p{color:var(--abu)}
+/* v12: samakan halaman dalam dengan beranda (pola editorial) */
+.judul-bagian{border-bottom:1px solid var(--garis);padding-bottom:16px}
+.judul-kelompok{display:flex;align-items:baseline;gap:16px;margin:48px 0 8px}
+.judul-kelompok:first-child{margin-top:32px}
+.nomor-kelompok{color:var(--oranye);font-size:1.4rem;font-weight:800}
+.jumlah-kelompok{margin-left:auto;color:var(--abu);font-size:.95rem;white-space:nowrap}
+.stylist-baris:hover{background:#fff;box-shadow:inset 3px 0 var(--oranye)}
+.stepper{gap:0}
+.step{flex:1;text-align:left;padding:16px 16px 16px 0}
+.step .no{display:block;font-size:2rem;font-weight:800;line-height:1;margin-bottom:4px;color:var(--abu)}
+.step.aktif .no{color:var(--oranye)}
+.step.selesai .no{color:var(--coklat)}
+.promo-banner{position:relative;padding-left:44px}
+.promo-banner::before{content:"";position:absolute;left:0;top:0;bottom:0;width:20px;background:repeating-linear-gradient(135deg,var(--oranye) 0 10px,#fff 10px 20px,var(--coklat) 20px 30px)}
+.panel-ringkasan{background:var(--coklat);color:#fff}
+.panel-ringkasan h3{color:#fff}
+.panel-ringkasan .ringkasan-item{border-bottom-color:#3a2e2e}
+.panel-ringkasan .ringkasan-item span:first-child{color:var(--abu-gelap)}
+.panel-ringkasan .ringkasan-item .nilai{color:#fff}
+.panel-ringkasan .total .nilai{color:var(--oranye)}
+.panel-ringkasan .info-bayar{color:var(--abu-gelap)}
+.riwayat-wrap{border-top:1px solid var(--garis);padding-top:24px}
+.nomor-riwayat{color:var(--oranye);font-weight:800;margin-right:4px}
+.riwayat-item:hover{background:var(--oranye);color:#fff}
+.riwayat-item:hover span{color:#ffe9e0!important}
+.riwayat-item:hover strong{color:#fff}
+.statistik{border-top:4px solid var(--oranye)}
+.kartu-testimoni{position:relative;padding-top:56px}
+.kartu-testimoni::before{content:"\201C";position:absolute;top:8px;left:20px;font-size:4rem;color:var(--oranye);line-height:1;font-weight:700}
+.kartu-testimoni .nama-testimoni{color:var(--oranye);font-weight:600}
+.kartu-lokasi{position:relative}
+.kartu-lokasi::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:repeating-linear-gradient(135deg,var(--oranye) 0 6px,#fff 6px 12px,var(--coklat) 12px 18px);z-index:2}
+.kartu-lokasi .lokasi-isi{padding-left:28px}
+.sec-head h1{margin:0}
 .foot-besar{font-size:clamp(2.2rem,8vw,4rem);font-weight:700;line-height:1.1;color:#fff;margin:0 0 32px;max-width:14ch}
 
 footer{background:var(--pekat);color:var(--abu-gelap);padding:48px 0 24px;font-size:.95rem}

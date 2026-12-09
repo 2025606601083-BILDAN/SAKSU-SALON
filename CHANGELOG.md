@@ -2,6 +2,10 @@
 
 Semua perubahan penting di repo ini dicatat di sini.
 
+## [12.0.0] — 9 Desember 2026
+
+- Samakan halaman dalam dengan beranda (pola editorial v11): semua halaman dalam kini pakai header 2 kolom (judul kiri, intro kanan, garis bawah) — Layanan, Booking, Tentang. Layanan: tiap kelompok harga diberi nomor (01–05) + jumlah layanan, baris hairstylist dapat garis oranye saat di-hover. Booking: stepper jadi angka besar di atas label langkah, banner promo diberi strip barber pole, panel ringkasan jadi gelap seperti papan jadwal & kartu konfirmasi. Konfirmasi: riwayat diberi nomor (01, 02...) dan hover jadi blok oranye seperti baris harga. Tentang: testimoni diberi tanda kutip oranye besar + nama oranye, kartu lokasi diberi strip barber pole, band statistik diberi garis oranye di atas, semua judul bagian bergaris bawah. JS/data/tarif/jam/foto tidak berubah; semua hook dipertahankan.
+
 ## [11.0.0] — 9 Desember 2026
 
 - Gabungan v10 + versi Claude (saksu.zip, satu halaman): Bootstrap 5.3.3 dan font Jost kini di-host lokal (css/bootstrap.min.css, js/bootstrap.bundle.min.js, fonts/*.woff2) — tidak ada lagi CDN/Google Fonts. Papan "Jadwal hari ini" di beranda (strip barber pole, tanggal, 5 slot berikutnya + tombol "Ambil" yang mengisi tanggal & jam di form booking lewat ?tanggal=&?jam=; booking.js dipertahankan jamnya kalau masih kosong buat hairstylist yang dipilih). Baris harga di-hover jadi blok oranye penuh. Radius 0 di semua elemen (form, slot, variabel Bootstrap). Kartu konfirmasi jadi gelap dengan kode oranye. Footer ditambah baris besar "Booking dulu, datang tinggal potong." Header section Layanan jadi pola 2 kolom (judul kiri, intro kanan, garis bawah). Yang sengaja tidak diambil: struktur satu halaman (tugas butuh 4–5 halaman) dan opsi kapster "Siapa saja" (butuh ubah logika slot per hairstylist). JS/data/tarif/jam tidak berubah.

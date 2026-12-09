@@ -218,7 +218,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     isi.innerHTML =
-      html || '<p style="color:var(--abu); font-size:0.9rem;">Belum ada layanan yang dipilih. Mulai dari langkah 1 dulu.</p>';
+      html || '<p style="color:var(--abu-gelap); font-size:0.9rem;">Belum ada layanan yang dipilih. Mulai dari langkah 1 dulu.</p>';
     totalEl.textContent = formatRupiah(total);
   }
 

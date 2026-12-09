@@ -169,12 +169,14 @@
         return;
       }
 
-      riwayat.slice().reverse().forEach(function (r) {
+      riwayat.slice().reverse().forEach(function (r, idx) {
         const dd = new Date(r.tanggal + "T00:00:00");
         const namaHairstylist = r.hairstylist || r.stylist || "-";
+        const nomor = String(idx + 1).padStart(2, "0");
         const kartu = document.createElement("div");
         kartu.className = "riwayat-item" + (bookingAktif && r.kode === bookingAktif.kode ? " aktif-kartu" : "");
         kartu.innerHTML =
+          '<span class="nomor-riwayat">' + nomor + "</span>" +
           "<div><strong>" + r.kode + "</strong> &middot; " + r.layanan +
           '<br><span style="color:var(--abu);">Hairstylist: ' + namaHairstylist + "</span></div>" +
           '<div style="text-align:right;"><span style="color:var(--abu);">' +

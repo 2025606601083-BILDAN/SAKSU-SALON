@@ -33,14 +33,16 @@
   <main>
     <nav class="remah" aria-label="Breadcrumb"><div class="container"><a href="index.html">Beranda</a> &bull; <span>Layanan</span></div></nav>
     <div class="container lebar-isi">
-      <h1>Layanan</h1>
-      <p>Semua harga sudah bersih tanpa tambahan biaya di kasir. Klik salah satu baris untuk langsung lanjut ke halaman booking.</p>
+      <div class="row g-4 align-items-end sec-head mb-5 pb-3">
+        <div class="col-lg-5"><h1>Layanan</h1></div>
+        <div class="col-lg-4"><p class="mb-0">Semua harga sudah bersih tanpa tambahan biaya di kasir. Klik salah satu baris untuk langsung lanjut ke halaman booking.</p></div>
+      </div>
 
       <!-- Daftar harga per kategori, dibuat otomatis dari js/data.js -->
       <div id="layananGrid"></div>
 
       <!-- Bagian 2: kenalan sama hairstylist, datanya juga dari data.js -->
-      <h2>Hairstylist kami</h2>
+      <h2 class="judul-bagian">Hairstylist kami</h2>
       <p>Rating di bawah diambil dari penilaian pelanggan setelah potong. Kamu bisa langsung booking dengan hairstylist pilihanmu.</p>
       <div id="hairstylistGrid"></div>
     </div>
@@ -94,10 +96,15 @@
       { judul: "Perawatan", ids: ["facial", "hairspa"] },
     ];
 
-    KELOMPOK.forEach(function (kel) {
+    KELOMPOK.forEach(function (kel, idx) {
       const h2 = document.createElement("h2");
       h2.className = "judul-kelompok";
-      h2.textContent = kel.judul;
+      const nomor = String(idx + 1).padStart(2, "0");
+      const jumlah = kel.ids.length + (kel.ids.length > 1 ? " layanan" : " layanan");
+      h2.innerHTML =
+        '<span class="nomor-kelompok">' + nomor + '</span>' +
+        "<span>" + kel.judul + "</span>" +
+        '<span class="jumlah-kelompok">' + jumlah + "</span>";
       grid.appendChild(h2);
 
       const ul = document.createElement("ul");
