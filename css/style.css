@@ -13,6 +13,7 @@ main>.container{padding-top:48px;padding-bottom:72px}
 .lebar-isi{max-width:920px}
 
 .header-situs{background:var(--pekat);position:relative;z-index:20}
+body.beranda .header-situs{position:absolute;top:0;left:0;right:0;background:transparent}
 .bar-atas{display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:16px}
 .logo{color:#fff;font-weight:800;font-size:1.5rem;text-decoration:none;margin-right:auto}
 .nav-menu{display:flex;gap:28px;list-style:none;margin:0;padding:0}
@@ -61,13 +62,6 @@ main>.container{padding-top:48px;padding-bottom:72px}
 .lencana,.badge-hemat,.promo-badge{font-size:.8rem;color:var(--oranye);margin-left:8px;font-weight:600}
 .promo-badge{margin:0}
 
-.area-filter{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin:28px 0 8px}
-.area-filter input{max-width:280px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{border:1px solid var(--coklat);background:none;border-radius:4px;padding:5px 16px;color:var(--coklat)}
-.chip.aktif{background:var(--coklat);color:#fff}
-.info-jumlah{color:var(--abu);font-size:.9rem}
-.empty-state{padding:24px 0}
 .stylist-baris{display:flex;gap:20px;padding:20px 0;border-bottom:1px solid var(--garis)}
 .stylist-baris img{width:104px;height:104px;object-fit:cover}
 .stylist-info .nama{font-weight:600;font-size:1.25rem}
@@ -124,6 +118,33 @@ main>.container{padding-top:48px;padding-bottom:72px}
 figcaption{color:var(--abu);font-size:.88rem;margin-top:8px}
 .table{--bs-table-bg:transparent}
 .status-libur{color:var(--oranye)}
+
+/* v10: pola referensi semua halaman */
+.remah{background:var(--krem);padding:16px 0;font-size:.92rem;color:var(--abu)}
+.remah a{color:var(--abu);text-decoration:none}
+.remah a:hover{color:var(--oranye)}
+.slogan{background:#fff;padding:48px 0;text-align:center}
+.slogan p{font-size:1.3rem;font-weight:600;color:var(--coklat);max-width:720px;margin:0 auto;line-height:1.5}
+.intro-bagian{max-width:640px;margin-bottom:32px;color:var(--abu)}
+.grid-layanan{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.kartu-layanan{background:#fff;padding-bottom:24px}
+.kartu-layanan img{width:100%;height:200px;object-fit:cover}
+.kartu-layanan h3,.kartu-layanan p,.kartu-layanan a{padding-left:20px;padding-right:20px}
+.kartu-layanan h3{margin:20px 0 8px}
+.kartu-layanan p{color:var(--abu);font-size:.95rem}
+.kartu-layanan a{display:inline-block;margin-top:8px}
+.judul-kelompok{margin:48px 0 8px}
+.judul-kelompok:first-child{margin-top:32px}
+.wa-besar{color:#fff;font-size:1.6rem;font-weight:800;text-decoration:none}
+.wa-besar:hover{color:var(--oranye)}
+.grid-testimoni{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:24px}
+.kartu-testimoni{background:#fff;padding:24px;margin:0}
+.kartu-testimoni p{font-size:1.05rem}
+.nama-testimoni{color:var(--abu);font-size:.9rem;margin:12px 0 0}
+.kartu-lokasi{background:#fff}
+.kartu-lokasi img{width:100%;height:220px;object-fit:cover}
+.lokasi-isi{padding:24px}
+.lokasi-isi p{color:var(--abu);font-size:.95rem}
 
 footer{background:var(--pekat);color:var(--abu-gelap);padding:48px 0 24px;font-size:.95rem}
 footer strong{color:#fff}

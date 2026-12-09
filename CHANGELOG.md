@@ -2,6 +2,10 @@
 
 Semua perubahan penting di repo ini dicatat di sini.
 
+## [10.0.0] — 9 Desember 2026
+
+- Buat ulang total mengikuti pola semua halaman nextsalon.co.id (10 halaman dipelajari): header transparan di atas hero beranda; breadcrumb "Beranda • Halaman" di halaman dalam; band slogan sebelum footer ("Kami percaya, harga yang lebih mahal tidak selalu berarti kamu lebih puas."); footer gelap dengan nomor WhatsApp besar. Beranda: daftar harga diganti 4 kartu layanan berfoto (Potong Rambut, Cukur & Jenggot, Perawatan, Paket Hemat) + tanda tangan tim. Layanan: filter/pencarian dihapus, diganti 5 kelompok kategori (Paket Hemat, Potong Rambut, Coloring & Smoothing, Cukur & Jenggot, Perawatan) + hairstylist tetap. Booking: form 3 langkah dipertahankan, ditambah kotak chat WhatsApp sebagai alternatif. Tentang: cerita → band statistik (5 Tahun, 12.000+, 4 Hairstylist, 4.8/5) → testimoni "Apa kata mereka?" → kartu lokasi berfoto. Halaman Franchise, Career, Academy, dan Milestone referensi tidak ditiru (tidak relevan untuk salon kecil/tugas). JS dan data tidak berubah.
+
 ## [9.2.0] — 9 Desember 2026
 
 - Penyesuaian presisi mengikuti dokumen design system referensi (nextsalon.co.id-DESIGN.md): judul hero 45px di HP → 80px di desktop (sebelumnya maks. 67px); judul halaman 48.83px; tinggi bar navigasi 80px; tombol utama padding 20px 40px dan radius 0 di semua tombol (sebelumnya 4px); jarak antar bagian 72px di HP → 160px di desktop (token section referensi); line-height isi 1.8; teks tombol capitalize. Palet dan font tidak berubah (sudah sama dengan referensi). Hanya css/style.css yang berubah.
