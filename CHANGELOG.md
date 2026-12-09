@@ -2,6 +2,10 @@
 
 Semua perubahan penting di repo ini dicatat di sini.
 
+## [11.0.0] — 9 Desember 2026
+
+- Gabungan v10 + versi Claude (saksu.zip, satu halaman): Bootstrap 5.3.3 dan font Jost kini di-host lokal (css/bootstrap.min.css, js/bootstrap.bundle.min.js, fonts/*.woff2) — tidak ada lagi CDN/Google Fonts. Papan "Jadwal hari ini" di beranda (strip barber pole, tanggal, 5 slot berikutnya + tombol "Ambil" yang mengisi tanggal & jam di form booking lewat ?tanggal=&?jam=; booking.js dipertahankan jamnya kalau masih kosong buat hairstylist yang dipilih). Baris harga di-hover jadi blok oranye penuh. Radius 0 di semua elemen (form, slot, variabel Bootstrap). Kartu konfirmasi jadi gelap dengan kode oranye. Footer ditambah baris besar "Booking dulu, datang tinggal potong." Header section Layanan jadi pola 2 kolom (judul kiri, intro kanan, garis bawah). Yang sengaja tidak diambil: struktur satu halaman (tugas butuh 4–5 halaman) dan opsi kapster "Siapa saja" (butuh ubah logika slot per hairstylist). JS/data/tarif/jam tidak berubah.
+
 ## [10.0.0] — 9 Desember 2026
 
 - Buat ulang total mengikuti pola semua halaman nextsalon.co.id (10 halaman dipelajari): header transparan di atas hero beranda; breadcrumb "Beranda • Halaman" di halaman dalam; band slogan sebelum footer ("Kami percaya, harga yang lebih mahal tidak selalu berarti kamu lebih puas."); footer gelap dengan nomor WhatsApp besar. Beranda: daftar harga diganti 4 kartu layanan berfoto (Potong Rambut, Cukur & Jenggot, Perawatan, Paket Hemat) + tanda tangan tim. Layanan: filter/pencarian dihapus, diganti 5 kelompok kategori (Paket Hemat, Potong Rambut, Coloring & Smoothing, Cukur & Jenggot, Perawatan) + hairstylist tetap. Booking: form 3 langkah dipertahankan, ditambah kotak chat WhatsApp sebagai alternatif. Tentang: cerita → band statistik (5 Tahun, 12.000+, 4 Hairstylist, 4.8/5) → testimoni "Apa kata mereka?" → kartu lokasi berfoto. Halaman Franchise, Career, Academy, dan Milestone referensi tidak ditiru (tidak relevan untuk salon kecil/tugas). JS dan data tidak berubah.

@@ -106,7 +106,10 @@ document.addEventListener("DOMContentLoaded", function () {
 
       function pilihDia() {
         pilihan.hairstylist = b;
-        pilihan.jam = null;
+        // Jam dari papan jadwal dipertahankan kalau masih kosong buat hairstylist ini
+        if (pilihan.jam && pilihan.tanggal && slotPenuh(pilihan.tanggal, pilihan.jam)) {
+          pilihan.jam = null;
+        }
         document.querySelectorAll("#pilihHairstylist .card-hairstylist-pilih").forEach(function (k) {
           k.classList.remove("selected");
         });
@@ -361,6 +364,17 @@ document.addEventListener("DOMContentLoaded", function () {
   if (hairstylistParam) {
     const ketemuB = HAIRSTYLIST.find(function (x) { return x.id === hairstylistParam; });
     if (ketemuB) pilihan.hairstylist = ketemuB;
+  }
+
+  // Ambil tanggal & jam dari papan jadwal di beranda (?tanggal=YYYY-MM-DD&jam=HH:MM)
+  const tanggalParam = params.get("tanggal");
+  const jamParam = params.get("jam");
+  if (tanggalParam && /^\d{4}-\d{2}-\d{2}$/.test(tanggalParam)) {
+    pilihan.tanggal = tanggalParam;
+    inputTgl.value = tanggalParam;
+  }
+  if (jamParam && /^\d{2}:\d{2}$/.test(jamParam)) {
+    pilihan.jam = jamParam;
   }
 
   gambarPilihanLayanan();

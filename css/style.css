@@ -1,6 +1,12 @@
 /* SAKSU - gaya mengikuti nextsalon.co.id. Bootstrap hanya untuk kerangka. */
+/* Font Jost di-host lokal (fonts/), tanpa Google Fonts CDN */
+@font-face{font-family:'Jost';font-weight:400;font-display:swap;src:url(../fonts/jost-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:'Jost';font-weight:500;font-display:swap;src:url(../fonts/jost-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:'Jost';font-weight:600;font-display:swap;src:url(../fonts/jost-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:'Jost';font-weight:700;font-display:swap;src:url(../fonts/jost-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:'Jost';font-weight:800;font-display:swap;src:url(../fonts/jost-latin-700-normal.woff2) format("woff2")}
 :root{--oranye:#F73F03;--oranye-muda:#FD7649;--coklat:#271F1F;--pekat:#221212;--krem:#F7F4F0;--abu-gelap:#A1A1A1;--abu:#6b6060;--garis:#e2dbd3;--merah:#b42b00;--hijau:#271F1F;
---bs-body-font-family:'Jost',sans-serif;--bs-body-color:#271F1F;--bs-body-bg:#F7F4F0}
+--bs-body-font-family:'Jost',sans-serif;--bs-body-color:#271F1F;--bs-body-bg:#F7F4F0;--bs-border-radius:0;--bs-border-radius-sm:0;--bs-border-radius-lg:0}
 body{font-family:'Jost',sans-serif;background:var(--krem);color:var(--coklat);font-size:1.05rem;line-height:1.8}
 h1,h2,h3,h4{font-weight:700;line-height:1.2}
 h1{font-size:clamp(2.5rem,6vw,3.05rem);margin-bottom:16px}
@@ -53,8 +59,11 @@ body.beranda .header-situs{position:absolute;top:0;left:0;right:0;background:tra
 /* Baris layanan */
 .daftar-harga{list-style:none;padding:0;margin:0}
 .daftar-harga li{border-bottom:1px solid var(--garis)}
-.baris-harga{display:flex;justify-content:space-between;gap:24px;padding:20px 0;color:inherit;text-decoration:none}
-.baris-harga:hover .nama{color:var(--oranye)}
+.baris-harga{display:flex;justify-content:space-between;gap:24px;padding:20px 16px;color:inherit;text-decoration:none}
+.baris-harga:hover{background:var(--oranye);color:#fff}
+.baris-harga:hover .nama{color:#fff}
+.baris-harga:hover .ket{color:#ffe9e0}
+.baris-harga:hover .harga-daftar{color:#fff}
 .baris-harga .nama{display:block;font-weight:600;font-size:1.25rem}
 .baris-harga .ket{display:block;color:var(--abu);font-size:.95rem}
 .kolom-harga{text-align:right;white-space:nowrap}
@@ -83,13 +92,13 @@ body.beranda .header-situs{position:absolute;top:0;left:0;right:0;background:tra
 .card-hairstylist-pilih{border:1px solid var(--garis);padding:14px;cursor:pointer}
 .card-hairstylist-pilih img{width:72px;height:72px;object-fit:cover}
 .slot-grid{display:flex;flex-wrap:wrap;gap:8px}
-.slot{border:1px solid var(--coklat);background:#fff;color:var(--coklat);border-radius:4px;padding:8px 18px}
+.slot{border:1px solid var(--coklat);background:#fff;color:var(--coklat);border-radius:0;padding:8px 18px}
 .slot.dipilih{background:var(--oranye);border-color:var(--oranye);color:#fff}
 .slot.penuh{text-decoration:line-through;opacity:.4;cursor:not-allowed}
 .form-group{margin-bottom:18px}
 .form-group label{display:block;font-weight:500;margin-bottom:6px}
 .form-group .checkbox-label{display:flex;gap:10px;font-weight:400}
-.form-control{border-radius:4px;border-color:#cfc6bd;padding:10px 12px}
+.form-control{border-radius:0;border-color:#cfc6bd;padding:10px 12px}
 .form-control:focus{border-color:var(--oranye);box-shadow:none}
 .error-msg{display:none;color:var(--merah);font-size:.9rem}
 .error-msg.tampil,.error-msg.show,.has-error .error-msg{display:block}
@@ -107,7 +116,14 @@ body.beranda .header-situs{position:absolute;top:0;left:0;right:0;background:tra
 
 /* Konfirmasi & Tentang */
 .konfirmasi-wrap{max-width:680px}
-.kartu-konfirmasi{background:#fff;padding:32px}
+.kartu-konfirmasi{background:var(--coklat);color:#fff;padding:32px}
+.kartu-konfirmasi h1{color:#fff}
+.kartu-konfirmasi .label-atas{color:var(--abu-gelap)}
+.kartu-konfirmasi .baris-detail{border-bottom-color:#3a2e2e}
+.kartu-konfirmasi .baris-detail span:first-child{color:var(--abu-gelap)}
+.kartu-konfirmasi .catatan-lokasi{color:var(--abu-gelap)}
+.kartu-konfirmasi .btn-outline{border-color:#fff;background:transparent;color:#fff}
+.kartu-konfirmasi .btn-outline:hover{background:#fff;color:var(--coklat)}
 .label-atas{color:var(--abu);margin:0}
 .aksi-konfirmasi{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .riwayat-wrap{margin-top:40px}
@@ -125,7 +141,6 @@ figcaption{color:var(--abu);font-size:.88rem;margin-top:8px}
 .remah a:hover{color:var(--oranye)}
 .slogan{background:#fff;padding:48px 0;text-align:center}
 .slogan p{font-size:1.3rem;font-weight:600;color:var(--coklat);max-width:720px;margin:0 auto;line-height:1.5}
-.intro-bagian{max-width:640px;margin-bottom:32px;color:var(--abu)}
 .grid-layanan{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
 .kartu-layanan{background:#fff;padding-bottom:24px}
 .kartu-layanan img{width:100%;height:200px;object-fit:cover}
@@ -145,6 +160,21 @@ figcaption{color:var(--abu);font-size:.88rem;margin-top:8px}
 .kartu-lokasi img{width:100%;height:220px;object-fit:cover}
 .lokasi-isi{padding:24px}
 .lokasi-isi p{color:var(--abu);font-size:.95rem}
+
+/* v11: gabungan v10 + versi Claude */
+.papan-wrap{padding:40px 0 8px}
+.papan-jadwal{background:#222323;color:#fff;padding:32px 32px 20px 56px;position:relative;max-width:680px;margin:0 auto}
+.papan-jadwal::before{content:"";position:absolute;left:0;top:0;bottom:0;width:20px;background:repeating-linear-gradient(135deg,var(--oranye) 0 10px,#fff 10px 20px,var(--coklat) 20px 30px)}
+.papan-jadwal h2{font-size:1.5rem;margin:0 0 4px;color:#fff}
+.papan-tanggal{color:var(--abu-gelap);margin:0 0 16px}
+.baris-slot{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #2c2d2e;font-weight:500}
+.baris-slot .status-slot{color:var(--abu-gelap)}
+.btn-ambil{background:none;border:0;border-bottom:1px solid var(--oranye);color:var(--oranye);font-weight:500;padding:0;text-decoration:none;cursor:pointer}
+.papan-kosong{color:var(--abu-gelap);margin:0}
+.sec-head{border-bottom:1px solid var(--garis)}
+.sec-head h2{margin:0}
+.sec-head p{color:var(--abu)}
+.foot-besar{font-size:clamp(2.2rem,8vw,4rem);font-weight:700;line-height:1.1;color:#fff;margin:0 0 32px;max-width:14ch}
 
 footer{background:var(--pekat);color:var(--abu-gelap);padding:48px 0 24px;font-size:.95rem}
 footer strong{color:#fff}
