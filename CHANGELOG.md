@@ -2,6 +2,10 @@
 
 Semua perubahan penting di repo ini dicatat di sini.
 
+## [9.2.0] — 9 Desember 2026
+
+- Penyesuaian presisi mengikuti dokumen design system referensi (nextsalon.co.id-DESIGN.md): judul hero 45px di HP → 80px di desktop (sebelumnya maks. 67px); judul halaman 48.83px; tinggi bar navigasi 80px; tombol utama padding 20px 40px dan radius 0 di semua tombol (sebelumnya 4px); jarak antar bagian 72px di HP → 160px di desktop (token section referensi); line-height isi 1.8; teks tombol capitalize. Palet dan font tidak berubah (sudah sama dengan referensi). Hanya css/style.css yang berubah.
+
 ## [9.1.0] — 9 Desember 2026
 
 - Hero beranda diubah mengikuti komposisi referensi Next Salon: foto jadi latar full-bleed dengan overlay gelap, teks di tengah (judul, subjudul, tombol oranye). Sebelumnya hero berupa blok gelap polos dengan teks rata kiri dan foto terpisah di samping/bawah — komposisinya masih terasa seperti template AI. Baris jam buka hari ini dipindah ke bawah hero sebagai satu baris teks di tengah. Hook #papanTanggal, #chipJamHariIni, dan #populerList tetap.

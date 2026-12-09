@@ -1,10 +1,10 @@
 /* SAKSU - gaya mengikuti nextsalon.co.id. Bootstrap hanya untuk kerangka. */
 :root{--oranye:#F73F03;--oranye-muda:#FD7649;--coklat:#271F1F;--pekat:#221212;--krem:#F7F4F0;--abu-gelap:#A1A1A1;--abu:#6b6060;--garis:#e2dbd3;--merah:#b42b00;--hijau:#271F1F;
 --bs-body-font-family:'Jost',sans-serif;--bs-body-color:#271F1F;--bs-body-bg:#F7F4F0}
-body{font-family:'Jost',sans-serif;background:var(--krem);color:var(--coklat);font-size:1.05rem;line-height:1.6}
+body{font-family:'Jost',sans-serif;background:var(--krem);color:var(--coklat);font-size:1.05rem;line-height:1.8}
 h1,h2,h3,h4{font-weight:700;line-height:1.2}
-h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:16px}
-h2{font-size:clamp(1.6rem,3vw,2.3rem);margin:40px 0 16px}
+h1{font-size:clamp(2.5rem,6vw,3.05rem);margin-bottom:16px}
+h2{font-size:clamp(2rem,5vw,3.05rem);margin:40px 0 16px}
 h3{font-size:1.35rem}
 a{color:var(--oranye)}
 img{max-width:100%}
@@ -13,7 +13,7 @@ main>.container{padding-top:48px;padding-bottom:72px}
 .lebar-isi{max-width:920px}
 
 .header-situs{background:var(--pekat);position:relative;z-index:20}
-.bar-atas{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:16px}
+.bar-atas{display:flex;align-items:center;justify-content:space-between;min-height:80px;gap:16px}
 .logo{color:#fff;font-weight:800;font-size:1.5rem;text-decoration:none;margin-right:auto}
 .nav-menu{display:flex;gap:28px;list-style:none;margin:0;padding:0}
 .nav-menu a{color:#fff;text-decoration:none}
@@ -22,7 +22,7 @@ main>.container{padding-top:48px;padding-bottom:72px}
 #btnHamburger{display:none;background:none;border:0;padding:4px;color:#fff}
 #btnHamburger svg,.btn-tutup svg{width:26px;height:26px;stroke:currentColor;stroke-width:2;fill:none}
 
-.btn{font-weight:600;border-radius:4px;padding:11px 24px;border:1px solid transparent}
+.btn{font-weight:600;border-radius:0;padding:11px 24px;border:1px solid transparent;text-transform:capitalize}
 .btn-utama,.btn-utama:disabled{background:var(--oranye);color:#fff}
 .btn-utama:hover,.btn-utama:active,.btn.btn-utama:first-child:active{background:var(--oranye-muda);color:#fff}
 .btn-gelap,.btn-outline{background:var(--coklat);color:#fff}
@@ -34,13 +34,13 @@ main>.container{padding-top:48px;padding-bottom:72px}
 
 /* Beranda */
 .hero{background:linear-gradient(rgba(34,18,18,.72),rgba(34,18,18,.72)),url(../img/hero.jpg) center/cover no-repeat;color:#fff;min-height:88vh;display:flex;align-items:center;text-align:center;padding:80px 0}
-.judul-hero{font-size:clamp(2.6rem,9vw,4.2rem);font-weight:700;line-height:1.05}
+.judul-hero{font-size:clamp(2.8rem,11vw,5rem);font-weight:700;line-height:1.1}
 .sub-hero{color:#e8e0d8;max-width:34em;margin:0 auto 32px}
-.btn-hero{width:100%;max-width:420px;padding:16px;font-size:1.1rem}
+.btn-hero{width:100%;max-width:420px;padding:20px 40px;font-size:1.1rem}
 .info-buka{text-align:center;color:var(--abu);font-size:.95rem;margin:0;padding:20px 16px;background:var(--krem)}
 .info-buka #chipJamHariIni{display:block;margin-top:8px}
 .chip-jam{display:inline-block;margin-right:10px}
-.bagian{padding:56px 0}
+.bagian{padding:clamp(72px,12vw,160px) 0}
 .bagian h2{margin-top:0}
 .bagian-putih{background:#fff}
 .foto-tentang{width:100%;height:380px;object-fit:cover}
@@ -139,6 +139,5 @@ footer strong{color:#fff}
 .nav-menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--pekat);flex-direction:column;gap:14px;padding:16px 24px}
 .nav-menu.buka{display:flex}
 #btnHamburger{display:block}
-.bagian{padding:48px 0}
 }
 @media print{.header-situs,footer,.aksi-konfirmasi,.riwayat-wrap{display:none}}
